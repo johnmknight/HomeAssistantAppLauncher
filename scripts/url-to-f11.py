@@ -5,7 +5,7 @@ Usage Examples:
    python url_f11.py https://spacedashboard.com/
 
 2. Using curl to trigger via win_app_launcher:
-   curl "http://192.168.4.47:8081/launch-url-to-f11?key=https://spacedashboard.com/"
+   curl "http://YOUR_SERVER_IP:8081/launch-url-to-f11?key=https://spacedashboard.com/"
 """
 
 import sys
