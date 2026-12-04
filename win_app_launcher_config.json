@@ -1,12 +1,36 @@
 {
-    "apps": {
-        "launch-vkey": {
-            "type": "python",
-            "app_path": "vkey.py",
-            "play_music": false,
-            "browser": null
-        }
+  "apps": {
+    "launch-vkey": {
+      "type": "python",
+      "app_path": "vkey.py",
+      "play_music": false,
+      "browser": null
     },
-    "port": 8080,
-    "auto_start_enabled": false
+    "launch-chrome-tab-prev": {
+      "type": "python",
+      "app_path": "chrome-tab-prev.py",
+      "play_music": false,
+      "browser": null
+    },
+    "launch-chrome-tab-next": {
+      "type": "python",
+      "app_path": "chrome-tab-next.py",
+      "play_music": false,
+      "browser": null
+    },
+    "launch-monitor-toggle": {
+      "type": "python",
+      "app_path": "monitor-toggle.py",
+      "play_music": false,
+      "browser": null
+    },
+    "launch-audio-output": {
+      "type": "python",
+      "app_path": "audio-output.py",
+      "play_music": false,
+      "browser": null
+    }
+  },
+  "port": 8080,
+  "auto_start_enabled": false
 }
